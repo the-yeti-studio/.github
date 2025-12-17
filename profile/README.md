@@ -61,5 +61,5 @@ style="max-width: 1280px; border-radius: 8px;"
 
 <ul>
   <li><a href="https://yetistudio.ca">yetistudio.ca</a></li>
-  <li><a href="https://github.com/YOUR-ORG">github.com/YOUR-ORG</a></li>
+  <li><a href="https://github.com/YOUR-ORG">github.com/the-yeti-studio</a></li>
 </ul>
