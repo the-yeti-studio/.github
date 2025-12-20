@@ -31,7 +31,7 @@ style="max-width: 1280px; border-radius: 8px;"
   <tr>
     <td width="50%">
       <ul>
-        <li>Web platforms (Next.js, React, TypeScript)</li>
+        <li>Web platforms (React, Vue, TypeScript)</li>
         <li>Backend & APIs (Node.js, Go)</li>
         <li>Blockchain & Web3 systems</li>
       </ul>
@@ -61,5 +61,5 @@ style="max-width: 1280px; border-radius: 8px;"
 
 <ul>
   <li><a href="https://yetistudio.ca">yetistudio.ca</a></li>
-  <li><a href="https://github.com/YOUR-ORG">github.com/the-yeti-studio</a></li>
+  <li><a href="https://github.com/the-yeti-studio">github.com/the-yeti-studio</a></li>
 </ul>
